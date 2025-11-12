@@ -1,41 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="About me — simple personal site." />
   <title>About Me</title>
-
-  <!-- Google Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-
-  <!-- Link CSS -->
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <main class="site">
+    <header class="hero">
+      <div class="avatar">
+        <img src="images/myphoto.jpg" alt="Photo of me" width="320" height="320" loading="lazy" decoding="async">
+      </div>
+      <div class="intro">
+        <h1><span class="emoji" aria-hidden="true">💻</span>Your Name</h1>
+        <p class="tagline">A short tagline about you — developer, designer, maker.</p>
+        <p class="bio">Write a couple of sentences about yourself here: what you do, what you like, and where people can find you.</p>
+        <p class="links">
+          <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://twitter.com/your-handle" target="_blank" rel="noopener">Twitter</a>
+          <a href="mailto:you@example.com">Email</a>
+        </p>
+      </div>
+    </header>
 
-  <header>
-    <h1>Aliya Faizal</h1>
-    <p>CS Engineering Student | Tech Enthusiast | Dreamer 💻✨</p>
-  </header>
+    <section class="content">
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>Project One</strong> — short description and a link.</li>
+        <li><strong>Project Two</strong> — short description and a link.</li>
+      </ul>
 
-  <section>
-    <img src="myphoto.jpg" alt="My Photo" class="profile-img" />
-    <p>Hello! I'm Aliya, a computer science student passionate about web development, problem-solving, and design. I love learning new technologies and creating things that make life easier and more fun!</p>
-  </section>
+      <h2>Contact</h2>
+      <p>Feel free to reach out via email or GitHub.</p>
+    </section>
 
-  <h2>My Hobbies & Interests</h2>
-  <ul>
-    <li>Coding and exploring new frameworks</li>
-    <li>Listening to music</li>
-    <li>Reading tech blogs</li>
-    <li>Photography</li>
-  </ul>
+    <footer class="site-footer">
+      <small>© <span id="year"></span> Your Name</small>
+    </footer>
+  </main>
 
-  <p>Check out my work on <a href="https://github.com/" target="_blank">GitHub</a>!</p>
-
-  <footer>
-    <p>©️ 2025 Aliya Faizal | “Keep learning, keep building.”</p>
-  </footer>
-
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
